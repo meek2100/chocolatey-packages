@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
-$checksum = 'e200851d60c3a2042bb3543cfd0cfefd7acdeac43aec184a2837af6de1ad59e8'
-$url = 'https://download.airsquirrels.com/Reflector4/Windows/Reflector-4.1.2-32.msi'
-$checksum64 = 'b5c790b33413733e34d35c6e5b45c61a1c6d268db77de93273ecd6d0dc0d83d0'
-$url64 = 'https://download.airsquirrels.com/Reflector4/Windows/Reflector-4.1.2-64.msi'
+$checksum = 'ddf186dd33a6d192e427730defd51e6b9525c72f2ec09097a60bbcfc05546614'
+$url = 'https://download.airsquirrels.com/Reflector4/Windows/Reflector-4.1.3-32.msi'
+$checksum64 = '59c657bcb9aabfcfca21b67405f91f4480b78476e9283988124f8d6acca4d986'
+$url64 = 'https://download.airsquirrels.com/Reflector4/Windows/Reflector-4.1.3-64.msi'
 
 $packageArgs = @{
   packageName    = 'Reflector-4'
