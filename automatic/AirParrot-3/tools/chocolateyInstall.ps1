@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
-$checksum = '0f75a7e1702e889df479fd7cb069423808a0f80a68f3d81a948d38368e9730f4'
-$url = 'https://download.airsquirrels.com/AirParrot3/Windows/AirParrot-3.1.11-32.msi'
-$checksum64 = '268dece0de90ecae9402ba2ddccd0b1a95365d64b9ff90b3270b76c999fb7c24'
-$url64 = 'https://download.airsquirrels.com/AirParrot3/Windows/AirParrot-3.1.11-64.msi'
+$checksum = 'd903889efed485be05c3222efe968c57fe12d2a6719a60580fc79ffa9c53ecf7'
+$url = 'https://download.airsquirrels.com/AirParrot3/Windows/AirParrot-3.1.12-32.msi'
+$checksum64 = 'e3890abf9288b886b58c45b0c1d9526007986833ea776a398517efc9a22a1b61'
+$url64 = 'https://download.airsquirrels.com/AirParrot3/Windows/AirParrot-3.1.12-64.msi'
 
 $packageArgs = @{
   packageName    = 'AirParrot-3'
