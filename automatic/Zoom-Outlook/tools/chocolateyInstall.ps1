@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
  
-$checksum = '7b64c4453a8dc1d8173fcbc9224df53f5c51ae420f1bf49d9f1ca1f7ba27f6ea'
-$url = 'https://zoom.us/client/7.2.0.1283/ZoomOutlookPluginSetup.msi'
+$checksum = 'c9398eb1331fac47983894d0f18df1ad76e145879e152d49667fd069b446a46b'
+$url = 'https://zoom.us/client/7.3.0.1296/ZoomOutlookPluginSetup.msi'
 
 $packageArgs = @{
   packageName    = 'Zoom-Outlook'
